@@ -1,0 +1,18 @@
+{
+  "id": 700,
+  "category": {
+    "id": 0,
+    "name": "string"
+  },
+  "name": "dog-700",
+  "photoUrls": [
+    "string"
+  ],
+  "tags": [
+    {
+      "id": 0,
+      "name": "dog-700-tag700"
+    }
+  ],
+  "status": "sold"
+}
